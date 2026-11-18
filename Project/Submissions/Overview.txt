@@ -1,0 +1,14 @@
+The proposal in plain words
+
+The problem. Imagine you have a tiny, blurry photo and want a big, sharp version. The tiny photo doesn’t contain enough information, so an AI has to guess the missing detail. The guesses often look great. But a guess is not the truth. The AI might sharpen a number plate into digits that were never there, or a medical scan into a texture that isn’t real. A sharper picture is not necessarily a more accurate one.
+
+Our question. How much should the AI be allowed to guess? We train one AI model and give it a dial. At 0 it barely guesses and mostly just stretches the photo. At 1 it invents all the fine detail. We run the same photos at several dial settings and measure each result four ways:
+
+How good does it look?
+How close is it to the real original?
+If we shrink our result back down, do we get the small photo we started with? If not, it has contradicted the input.
+If we run the AI twice on the same photo, do we get different details? If so, it’s making things up rather than reading them from the photo.
+
+The second test. We add a reality check that forces the result to agree with the small photo at every step. Then we see whether it can stay sharp but be more honest, or whether honesty always costs sharpness.
+
+What you get at the end. Not a new AI, but a map: for a given tolerance for invented detail, here is the dial setting to use, and here is what it costs in sharpness and in time. We also compare against ordinary stretching (bicubic) and a standard AI (EDSR).
