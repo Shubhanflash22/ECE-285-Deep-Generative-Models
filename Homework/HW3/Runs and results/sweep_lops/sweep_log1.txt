@@ -1,0 +1,16 @@
+round 1: 4 runs, 1 in parallel
+[skip]  lin_lr2e4
+[skip]  cos_lr2e4
+[start] lin_lr1e4  (--lr 1e-4)
+[done]  lin_lr1e4 exit=0 after 77.7 min
+[start] lin_lr4e4  (--lr 4e-4)
+[done]  lin_lr4e4 exit=0 after 97.8 min
+Sweep finished in 175.5 min
+
+run                ep  FID(pool)  FID(blog)     IS   min
+lin_lr4e4          50      90.75     0.0515   3.99    59  <-- best
+lin_lr2e4          50      91.26     0.0448   3.58    59
+cos_lr2e4          50      96.15     0.0501   3.72    59
+lin_lr1e4          50      98.56     0.0455   3.19    59
+
+Best: lin_lr4e4 (FID 90.75). Copied to outputs_best/; wrote sweep_ddpm_results.csv

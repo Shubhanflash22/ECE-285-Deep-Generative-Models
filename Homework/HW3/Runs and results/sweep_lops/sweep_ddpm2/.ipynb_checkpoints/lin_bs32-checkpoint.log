@@ -1,0 +1,2 @@
+device cuda; 5179 images of 128x128; 161 steps/epoch
+U-Net params 18.20M

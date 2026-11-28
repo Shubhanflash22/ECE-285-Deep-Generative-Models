@@ -1,0 +1,33 @@
+device cuda; 5179 images of 128x128; 80 steps/epoch
+U-Net params 18.20M
+resumed from sweep_ddpm1/lin_lr1e4/ckpt.pt: continuing at epoch 21/50
+epoch  21/50  loss 0.0305  lr 6.28e-05  [21.5 min]
+epoch  22/50  loss 0.0297  lr 5.98e-05  [22.5 min]
+epoch  23/50  loss 0.0298  lr 5.67e-05  [23.6 min]
+epoch  24/50  loss 0.0294  lr 5.36e-05  [24.6 min]
+epoch  25/50  loss 0.0280  lr 5.05e-05  [25.6 min]  quick(1000,50 steps) FIDpool 142.9  FIDblog 0.0719  IS 2.46
+epoch  26/50  loss 0.0298  lr 4.74e-05  [30.7 min]
+epoch  27/50  loss 0.0274  lr 4.43e-05  [31.7 min]
+epoch  28/50  loss 0.0287  lr 4.13e-05  [32.7 min]
+epoch  29/50  loss 0.0287  lr 3.82e-05  [33.7 min]
+epoch  30/50  loss 0.0297  lr 3.52e-05  [34.8 min]
+epoch  31/50  loss 0.0276  lr 3.23e-05  [35.8 min]
+epoch  32/50  loss 0.0295  lr 2.95e-05  [36.8 min]
+epoch  33/50  loss 0.0277  lr 2.67e-05  [37.8 min]
+epoch  34/50  loss 0.0294  lr 2.40e-05  [38.9 min]
+epoch  35/50  loss 0.0272  lr 2.14e-05  [39.9 min]
+epoch  36/50  loss 0.0281  lr 1.90e-05  [40.9 min]
+epoch  37/50  loss 0.0277  lr 1.66e-05  [41.9 min]
+epoch  38/50  loss 0.0277  lr 1.44e-05  [43.0 min]
+epoch  39/50  loss 0.0278  lr 1.24e-05  [44.0 min]
+epoch  40/50  loss 0.0281  lr 1.05e-05  [45.0 min]
+epoch  41/50  loss 0.0279  lr 8.73e-06  [46.1 min]
+epoch  42/50  loss 0.0289  lr 7.14e-06  [47.1 min]
+epoch  43/50  loss 0.0261  lr 5.73e-06  [48.1 min]
+epoch  44/50  loss 0.0289  lr 4.49e-06  [49.1 min]
+epoch  45/50  loss 0.0285  lr 3.43e-06  [50.2 min]
+epoch  46/50  loss 0.0281  lr 2.56e-06  [51.2 min]
+epoch  47/50  loss 0.0272  lr 1.88e-06  [52.2 min]
+epoch  48/50  loss 0.0271  lr 1.40e-06  [53.2 min]
+epoch  49/50  loss 0.0272  lr 1.10e-06  [54.3 min]
+epoch  50/50  loss 0.0285  lr 1.00e-06  [55.3 min]  quick(1000,50 steps) FIDpool 118.9  FIDblog 0.0627  IS 3.11
